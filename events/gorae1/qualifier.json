@@ -8,17 +8,17 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1795850733745,
+ "updatedAt": 1795876726917,
  "snapshots": [
   {
-   "collectedAt": 1795850733725,
+   "collectedAt": 1795876726896,
    "rooms": [
     {
      "compeId": "55293",
      "no": 1,
      "name": "제1회 고래치컵 예선 #1",
      "host": "붕오떡",
-     "members": "15人（現在9人）",
+     "members": "15人（現在10人）",
      "asOf": "11/28",
      "players": [
       {
@@ -185,6 +185,26 @@
        "id": "519f16c7cf0bdbfe",
        "name": "にゅとりの",
        "roomRank": 6,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ],
+       "total": null
+      },
+      {
+       "id": "993dd4bfaac75335",
+       "name": "관악산현인",
+       "roomRank": null,
        "songs": [
         {
          "name": "Silent Jealousy",
