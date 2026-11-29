@@ -8,10 +8,10 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1795919944946,
+ "updatedAt": 1795947975288,
  "snapshots": [
   {
-   "collectedAt": 1795919944921,
+   "collectedAt": 1795947975270,
    "rooms": [
     {
      "compeId": "55293",
@@ -308,13 +308,33 @@
      "no": 4,
      "name": "제1회 고래치컵 예선 #4",
      "host": "넬론",
-     "members": "15人（現在1人）",
+     "members": "15人（現在2人）",
      "asOf": "11/29",
      "players": [
       {
        "id": "776f8213df124fa0",
        "name": "넬론",
        "roomRank": 1,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ],
+       "total": null
+      },
+      {
+       "id": "f1c6f5fdf8756d91",
+       "name": "맥스봉",
+       "roomRank": null,
        "songs": [
         {
          "name": "Silent Jealousy",
