@@ -8,10 +8,10 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1795915805550,
+ "updatedAt": 1795919944946,
  "snapshots": [
   {
-   "collectedAt": 1795915805532,
+   "collectedAt": 1795919944921,
    "rooms": [
     {
      "compeId": "55293",
