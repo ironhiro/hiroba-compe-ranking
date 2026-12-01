@@ -1,1 +1,3 @@
 collector/node_modules/
+trigger/node_modules/
+trigger/.wrangler/

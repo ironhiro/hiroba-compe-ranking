@@ -1,0 +1,17 @@
+# GitHub 예약 실행이 빠질 때를 대비해 Cloudflare Cron Triggers로 워크플로를 직접 실행한다.
+# 배포: cd trigger && npx wrangler deploy
+# 토큰: npx wrangler secret put GITHUB_TOKEN  (Fine-grained, 이 레포만, Actions: Read and write)
+name = "hiroba-trigger"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = false
+
+[vars]
+REPO = "ironhiro/hiroba-compe-ranking"
+
+[triggers]
+# Cloudflare cron은 UTC 기준
+crons = [
+  "50 1 * * *", # 10:50 KST 순위 수집 (오늘 이미 했으면 건너뜀)
+  "35 * * * *", # 매시 35분 방 인원 갱신
+]
