@@ -8,7 +8,7 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1796148021732,
+ "updatedAt": 1796166350047,
  "snapshots": [
   {
    "collectedAt": 1796148021732,
@@ -18,7 +18,7 @@
      "no": 1,
      "name": "제1회 고래치컵 예선 #1",
      "host": "붕오떡",
-     "members": "15人（現在10人）",
+     "members": "15人（現在12人）",
      "asOf": "12/01",
      "players": [
       {
@@ -735,7 +735,7 @@
     }
    ],
    "errors": [],
-   "membersAt": 1796148021732
+   "membersAt": 1796166350046
   },
   {
    "collectedAt": 1796002204435,
