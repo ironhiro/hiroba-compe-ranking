@@ -1,10 +1,9 @@
 name: 방 인원 갱신
 
 # 예약 실행 재등록용 수정 (2026-11-30)
+# 매시 05분에 Cloudflare Worker(trigger/)가 workflow_dispatch로 실행한다.
+# GitHub 예약 실행은 자주 빠지고, 같이 걸면 중복 실행되므로 schedule은 두지 않는다. 바뀐 게 있을 때만 커밋한다.
 on:
-  schedule:
-    # 매시간 05분 (정각은 GitHub 예약 실행이 몰려 늦어지기 쉬움). 바뀐 게 있을 때만 커밋한다.
-    - cron: '5 * * * *'
   workflow_dispatch:
     inputs:
       event:

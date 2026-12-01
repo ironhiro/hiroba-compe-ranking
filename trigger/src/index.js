@@ -1,6 +1,6 @@
 const JOBS = {
   '50 1 * * *': { workflow: 'collect-ranking.yml', inputs: { skip_if_done: 'true' } },
-  '35 * * * *': { workflow: 'collect-members.yml', inputs: {} },
+  '5 * * * *': { workflow: 'collect-members.yml', inputs: {} },
 };
 
 async function dispatch(env, { workflow, inputs }) {

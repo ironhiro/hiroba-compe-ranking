@@ -13,5 +13,5 @@ REPO = "ironhiro/hiroba-compe-ranking"
 # Cloudflare cron은 UTC 기준
 crons = [
   "50 1 * * *", # 10:50 KST 순위 수집 (오늘 이미 했으면 건너뜀)
-  "35 * * * *", # 매시 35분 방 인원 갱신
+  "5 * * * *",  # 매시 5분 방 인원 갱신
 ]
