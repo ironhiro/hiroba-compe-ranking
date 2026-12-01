@@ -8,7 +8,7 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1796166350047,
+ "updatedAt": 1796169570335,
  "snapshots": [
   {
    "collectedAt": 1796148021732,
@@ -220,6 +220,46 @@
          "score": null
         }
        ]
+      },
+      {
+       "id": null,
+       "name": "폴라게스트",
+       "total": null,
+       "roomRank": null,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ]
+      },
+      {
+       "id": null,
+       "name": "시안",
+       "total": null,
+       "roomRank": null,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ]
       }
      ]
     },
@@ -328,7 +368,7 @@
      "no": 4,
      "name": "제1회 고래치컵 예선 #4",
      "host": "넬론",
-     "members": "15人（現在2人）",
+     "members": "15人（現在3人）",
      "asOf": "12/01",
      "players": [
       {
@@ -356,6 +396,26 @@
        "name": "넬론",
        "total": null,
        "roomRank": 2,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ]
+      },
+      {
+       "id": null,
+       "name": "ざこどんだ",
+       "total": null,
+       "roomRank": null,
        "songs": [
         {
          "name": "Silent Jealousy",
@@ -735,7 +795,7 @@
     }
    ],
    "errors": [],
-   "membersAt": 1796166350046
+   "membersAt": 1796169570334
   },
   {
    "collectedAt": 1796002204435,
