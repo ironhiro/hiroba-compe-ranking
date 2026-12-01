@@ -3,7 +3,8 @@
 //
 // 환경 변수
 //   HIROBA_EMAIL, HIROBA_PASSWORD  반다이남코 ID (필수)
-//   HIROBA_ID_SALT                 플레이어 ID 해시용 salt. 확장과 같은 값이어야 전날 순위 비교가 이어진다 (필수)
+//   HIROBA_ID_SALT                 플레이어 ID 해시용 salt. 확장과 같은 값이어야 전날 순위 비교가 이어진다
+//                                  (ranking 필수. members에서 없으면 새 참가자를 명단에 넣지 못한다)
 //   HIROBA_TAIKO_NO                로그인할 카드의 태고 번호 (선택, 없으면 첫 카드)
 //   EVENT                          특정 대회 id만 수집 (선택, 없으면 status가 qualifier인 대회 전부)
 //   MODE=ranking | members         ranking: 순위 수집(하루 1번, 새 스냅샷) / members: 방 인원만 갱신(매시간)
@@ -15,7 +16,8 @@ import { createRequire } from 'node:module';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
-  applyMembers, applyRanking, finalizeAt, parseCompeDetail, parseCompeList, parseCompeRanking, parseHtml, roomMatcher,
+  applyMembers, applyRanking, finalizeAt, needsRoster, parseCompeDetail, parseCompeList, parseCompeRanking, parseHtml,
+  roomMatcher,
 } from './parse.mjs';
 
 // hiroba-js의 ESM 빌드는 확장자 없는 import라 Node에서 못 불러온다 → CJS 빌드 사용
@@ -140,6 +142,7 @@ async function searchRooms(getDoc, seriesName, knownIds) {
 /**
  * 확장의 pageCollectSeries와 같은 흐름: 검색 → 상세(주최·인원) → (withRanking이면) 랭킹.
  * withRanking=false면 players 없이 방 정보만 돌려준다.
+ * withRanking이 함수면 그 함수가 true를 돌려준 방만 랭킹을 읽는다.
  */
 async function collectRooms(getDoc, seriesName, knownIds, { withRanking }) {
   const { roomNo, found, unmatched, ids } = await searchRooms(getDoc, seriesName, knownIds);
@@ -162,7 +165,7 @@ async function collectRooms(getDoc, seriesName, knownIds, { withRanking }) {
         host: (fields['主催'] ?? '').trim(),
         members: (fields['人数'] ?? '').trim(),
       };
-      if (withRanking) {
+      if (typeof withRanking === 'function' ? withRanking(room) : withRanking) {
         const { doc: ranking } = await getDoc(`/compe_ranking.php?compeid=${compeId}`);
         Object.assign(room, parseCompeRanking(ranking));
       }
@@ -278,14 +281,16 @@ async function main() {
       const knownIds = [...new Set((data.snapshots ?? []).flatMap((s) => s.rooms.map((r) => String(r.compeId))))];
       const collected = await withRetry('수집', async () => {
         try {
-          return await collectRooms(getDoc, data.config.name, knownIds, { withRanking: mode === 'ranking' });
+          // 인원 갱신 때도 인원이 명단보다 많은 방은 랭킹을 읽어 새 참가자를 명단에 넣는다
+          const withRanking = mode === 'ranking' || (salt ? (room) => needsRoster(data, room) : false);
+          return await collectRooms(getDoc, data.config.name, knownIds, { withRanking });
         } catch (error) {
           if (error.code === 'NOT_LOGGED_IN') getDoc = makeClient(await login());
           throw error;
         }
       });
 
-      const result = mode === 'ranking' ? applyRanking(data, collected, salt) : applyMembers(data, collected);
+      const result = mode === 'ranking' ? applyRanking(data, collected, salt) : applyMembers(data, collected, salt);
       const line = `${id}: ${result.line}${result.errors.length ? ` · 경고 ${result.errors.length}건` : ''}`;
       result.errors.forEach((e) => log(`  ⚠ ${e}`));
 

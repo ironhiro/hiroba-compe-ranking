@@ -134,24 +134,43 @@ export function applyRanking(data, collected, salt) {
   };
 }
 
+/** "15人（現在8人）" → 8. 형식이 다르면 null */
+export function currentMembers(members) {
+  const match = String(members ?? '').match(/現在\s*(\d+)\s*人/);
+  return match ? Number(match[1]) : null;
+}
+
+/** 인원 갱신 때 이 방의 랭킹(명단)도 읽어야 하는지: 현재 인원이 최신 스냅샷의 명단보다 많으면 true */
+export function needsRoster(data, room) {
+  const known = data.snapshots?.[0]?.rooms.find((r) => String(r.compeId) === String(room.compeId));
+  const count = currentMembers(room.members);
+  return count !== null && count > (known?.players?.length ?? 0);
+}
+
 /**
  * 인원 갱신: 최신 스냅샷의 방 주최·인원만 바꾸고, 새로 생긴 방은 참가자 없이 추가한다.
- * 점수와 collectedAt은 건드리지 않는다(전날 대비 순위 변동이 유지되도록).
+ * 랭킹을 함께 읽은 방(players가 있는 방)은 명단에 없던 참가자만 덧붙인다.
+ * 기존 참가자의 점수와 collectedAt은 건드리지 않는다(전날 대비 순위 변동이 유지되도록).
  */
-export function applyMembers(data, collected) {
+export function applyMembers(data, collected, salt) {
   const [latest, ...rest] = data.snapshots;
-  const fresh = new Map(collected.rooms.map((room) => [String(room.compeId), room]));
+  const fresh = new Map(toSnapshot({ ...collected, rooms: collected.rooms.map((room) => ({ players: [], ...room })) }, salt)
+    .rooms.map((room, index) => [String(room.compeId), { ...room, fetched: Boolean(collected.rooms[index].players) }]));
   const diffs = [];
   const rooms = latest.rooms.map((room) => {
     const now = fresh.get(String(room.compeId));
     fresh.delete(String(room.compeId));
-    if (!now || (now.members === room.members && now.host === room.host)) return room;
-    diffs.push(`#${room.no} ${room.members} → ${now.members}`);
-    return { ...room, host: now.host, members: now.members };
+    if (!now) return room;
+    const known = new Set(room.players.map((p) => p.id ?? p.name));
+    const joined = now.fetched ? now.players.filter((p) => !known.has(p.id ?? p.name)) : [];
+    if (now.members === room.members && now.host === room.host && joined.length === 0) return room;
+    if (now.members !== room.members) diffs.push(`#${room.no} ${room.members} → ${now.members}`);
+    if (joined.length) diffs.push(`#${room.no} 명단 추가 ${joined.length}명`);
+    return { ...room, host: now.host, members: now.members, players: [...room.players, ...joined] };
   });
-  for (const room of fresh.values()) {
-    diffs.push(`#${room.no} 새 방 (${room.members})`);
-    rooms.push({ ...room, asOf: null, players: [] });
+  for (const { fetched, ...room } of fresh.values()) {
+    diffs.push(`#${room.no} 새 방 (${room.members}${room.players.length ? `, 명단 ${room.players.length}명` : ''})`);
+    rooms.push({ ...room, asOf: fetched ? room.asOf : null });
   }
   rooms.sort((a, b) => a.no - b.no);
 
