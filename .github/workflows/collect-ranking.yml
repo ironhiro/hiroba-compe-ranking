@@ -3,8 +3,13 @@ name: 예선 순위 수집
 # 예약 실행 재등록용 수정 (2026-11-30)
 on:
   schedule:
-    # 매일 10:30 KST (= 01:30 UTC). 히로바 기록 갱신(10:00) 이후. GitHub 예약 실행은 수~수십 분 늦게 돌 수 있다.
-    - cron: '30 1 * * *'
+    # 매일 10:30 KST (= 01:30 UTC). 히로바 기록 갱신(10:00) 이후.
+    # GitHub 예약 실행은 늦거나 아예 빠지는 일이 잦아서 예비 시각을 더 걸어 둔다.
+    # 이미 오늘 수집했으면 SKIP_IF_DONE으로 건너뛰므로 중복 커밋은 생기지 않는다.
+    - cron: '30 1 * * *'   # 10:30 KST
+    - cron: '17 2 * * *'   # 11:17 KST
+    - cron: '43 3 * * *'   # 12:43 KST
+    - cron: '23 5 * * *'   # 14:23 KST
   workflow_dispatch:
     inputs:
       event:
@@ -17,6 +22,10 @@ on:
         default: false
       force:
         description: '기간·최종 집계 여부와 상관없이 수집'
+        type: boolean
+        default: false
+      skip_if_done:
+        description: '오늘 이미 수집했으면 건너뜀 (외부 트리거용)'
         type: boolean
         default: false
 
@@ -56,6 +65,7 @@ jobs:
           EVENT: ${{ inputs.event }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
           FORCE: ${{ inputs.force && '1' || '0' }}
+          SKIP_IF_DONE: ${{ (github.event_name == 'schedule' || inputs.skip_if_done) && '1' || '0' }}
           MODE: ranking
         run: node collect.mjs
 

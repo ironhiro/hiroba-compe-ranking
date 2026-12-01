@@ -9,6 +9,7 @@
 //   MODE=ranking | members         ranking: 순위 수집(하루 1번, 새 스냅샷) / members: 방 인원만 갱신(매시간)
 //   FORCE=1                       기간·최종 집계 여부와 상관없이 수집
 //   DRY_RUN=1                      파일을 쓰지 않고 결과만 출력
+//   SKIP_IF_DONE=1                 (ranking) 오늘 갱신 시각 이후 이미 수집했으면 건너뜀. 예약 실행용
 import { appendFile, readFile, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import path from 'node:path';
@@ -218,6 +219,16 @@ async function findTargets(now) {
       if (end && (data.snapshots?.[0]?.collectedAt ?? 0) >= end) {
         log(`- ${ev.id}: 최종 집계가 끝나 건너뜀`);
         continue;
+      }
+      // 예약 실행은 여러 번 걸어 두므로(누락 대비), 오늘 갱신 시각 이후에 이미 순위를 모았으면 건너뛴다
+      if (MODE === 'ranking' && env.SKIP_IF_DONE === '1') {
+        const [hour, minute] = (config.refreshTime ?? '10:30').split(':').map(Number);
+        const today = new Date(now);
+        const refresh = new Date(today.getFullYear(), today.getMonth(), today.getDate(), hour, minute).getTime();
+        if (now >= refresh && (data.snapshots?.[0]?.collectedAt ?? 0) >= refresh) {
+          log(`- ${ev.id}: 오늘 순위 집계가 이미 끝나 건너뜀`);
+          continue;
+        }
       }
     }
     targets.push({ id: ev.id, file, data });
