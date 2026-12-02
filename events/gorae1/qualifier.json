@@ -8,7 +8,7 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1796177152135,
+ "updatedAt": 1796180750455,
  "snapshots": [
   {
    "collectedAt": 1796176298999,
@@ -18,7 +18,7 @@
      "no": 1,
      "name": "제1회 고래치컵 예선 #1",
      "host": "붕오떡",
-     "members": "15人（現在13人）",
+     "members": "15人（現在14人）",
      "asOf": "12/02",
      "players": [
       {
@@ -280,6 +280,26 @@
          "score": null
         }
        ]
+      },
+      {
+       "id": null,
+       "name": "경고한",
+       "total": null,
+       "roomRank": null,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ]
       }
      ]
     },
@@ -478,7 +498,7 @@
      "no": 5,
      "name": "제1회 고래치컵 예선 #5",
      "host": "흙",
-     "members": "15人（現在1人）",
+     "members": "15人（現在2人）",
      "asOf": "12/02",
      "players": [
       {
@@ -486,6 +506,26 @@
        "name": "흙",
        "total": null,
        "roomRank": 1,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ]
+      },
+      {
+       "id": null,
+       "name": "김태협",
+       "total": null,
+       "roomRank": null,
        "songs": [
         {
          "name": "Silent Jealousy",
@@ -835,7 +875,7 @@
     }
    ],
    "errors": [],
-   "membersAt": 1796177152135
+   "membersAt": 1796180750454
   },
   {
    "collectedAt": 1796148021732,
