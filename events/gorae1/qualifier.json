@@ -8,7 +8,7 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1796169821708,
+ "updatedAt": 1796173551692,
  "snapshots": [
   {
    "collectedAt": 1796169821708,
@@ -268,7 +268,7 @@
      "no": 2,
      "name": "제1회 고래치컵 예선 #2",
      "host": "수리겁",
-     "members": "15人（現在1人）",
+     "members": "15人（現在2人）",
      "asOf": "12/02",
      "players": [
       {
@@ -288,6 +288,26 @@
         {
          "name": "詩謳兎揺蕩兎",
          "score": 863960
+        }
+       ]
+      },
+      {
+       "id": null,
+       "name": "탄동",
+       "total": null,
+       "roomRank": null,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
         }
        ]
       }
@@ -795,7 +815,7 @@
     }
    ],
    "errors": [],
-   "membersAt": 1796169821708
+   "membersAt": 1796173551691
   },
   {
    "collectedAt": 1796148021732,
