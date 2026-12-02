@@ -168,6 +168,13 @@ async function collectRooms(getDoc, seriesName, knownIds, { withRanking }) {
       if (typeof withRanking === 'function' ? withRanking(room) : withRanking) {
         const { doc: ranking } = await getDoc(`/compe_ranking.php?compeid=${compeId}`);
         Object.assign(room, parseCompeRanking(ranking));
+        const missing = room.players.filter((p) => !p.taikoNo).length;
+        if (missing) {
+          // 태고 번호를 못 읽으면 ID가 비어 전날 순위와 이어지지 않는다. 원인 확인용으로 마크업 모양만 남긴다(숫자는 가림).
+          const shape = (ranking.querySelector('.festivalRankThumbList .player-info')?.outerHTML ?? '(player-info 없음)')
+            .replace(/\d/g, '9').replace(/\s+/g, ' ').slice(0, 300);
+          log(`  ⚠ #${no} 태고 번호 없음 ${missing}/${room.players.length}명: ${shape}`);
+        }
       }
       rooms.push(room);
     } catch (error) {

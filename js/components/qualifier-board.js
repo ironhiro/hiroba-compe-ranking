@@ -38,6 +38,22 @@ export function finalizeAt(config) {
 }
 
 /**
+ * 전날 순위 찾기. ID로 먼저 찾고, 어느 한쪽에 ID가 없으면(수집 경로에 따라 태고 번호를 못 읽은 경우)
+ * 이름으로 찾는다. 이름이 겹치는 사람은 이름으로 잇지 않는다.
+ */
+function rankLookup(ranked) {
+  const byKey = new Map(ranked.map((p) => [p.key, p.rank]));
+  const byName = new Map();
+  for (const p of ranked) byName.set(p.name, byName.has(p.name) ? null : p);
+  return (player) => {
+    const rank = byKey.get(player.key);
+    if (rank) return rank;
+    const same = byName.get(player.name);
+    return same && (!same.id || !player.id) ? same.rank : undefined;
+  };
+}
+
+/**
  * 모든 방의 참가자를 합쳐 총점 순으로 순위를 매긴다.
  * - 같은 점수는 같은 순위(1,2,2,4…)
  * - 같은 사람이 여러 방에 있으면 높은 점수 하나만 쓴다
@@ -64,9 +80,7 @@ export function buildStandings(snapshot, config, previousSnapshot = null) {
   const ranked = all.filter((p) => p.total !== null).sort((a, b) => b.total - a.total);
   const unranked = all.filter((p) => p.total === null).sort((a, b) => a.roomNo - b.roomNo || a.name.localeCompare(b.name));
 
-  const previousRanks = previousSnapshot
-    ? new Map(buildStandings(previousSnapshot, config).ranked.map((p) => [p.key, p.rank]))
-    : null;
+  const previousRanks = previousSnapshot ? rankLookup(buildStandings(previousSnapshot, config).ranked) : null;
   const cutoff = Number(config.cutoff);
   const reserves = Number(config.reserves ?? DEFAULT_RESERVES);
   const cutoffScore = ranked[cutoff - 1]?.total ?? null;
@@ -79,7 +93,7 @@ export function buildStandings(snapshot, config, previousSnapshot = null) {
     player.rank = player.total === lastScore ? lastRank : index + 1;
     lastScore = player.total;
     lastRank = player.rank;
-    const before = previousRanks?.get(player.key);
+    const before = previousRanks?.(player);
     player.change = before ? before - player.rank : null;
     player.isNew = Boolean(previousRanks) && !before;
     player.qualified = player.rank <= cutoff;
