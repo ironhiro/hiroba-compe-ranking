@@ -8,6 +8,8 @@ workers_dev = false
 
 [vars]
 REPO = "ironhiro/hiroba-compe-ranking"
+# 진행 중인 예선이 있는지 확인할 사이트 주소 (없으면 크론이 워크플로를 실행하지 않음)
+SITE = "https://ironhiro.github.io/hiroba-compe-ranking/"
 
 [triggers]
 # Cloudflare cron은 UTC 기준
