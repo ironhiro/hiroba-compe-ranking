@@ -148,6 +148,14 @@ export function needsRoster(data, room) {
 }
 
 /**
+ * 같은 방 안에서 같은 참가자인지. 둘 다 ID가 있으면 ID로, 어느 한쪽에 ID가 없으면(Actions 수집분은
+ * 태고 번호를 못 읽는다) 이름으로 본다.
+ */
+function samePlayer(a, b) {
+  return a.id && b.id ? a.id === b.id : a.name === b.name;
+}
+
+/**
  * 인원 갱신: 최신 스냅샷의 방 주최·인원만 바꾸고, 새로 생긴 방은 참가자 없이 추가한다.
  * 랭킹을 함께 읽은 방(players가 있는 방)은 명단에 없던 참가자만 덧붙인다.
  * 기존 참가자의 점수와 collectedAt은 건드리지 않는다(전날 대비 순위 변동이 유지되도록).
@@ -161,8 +169,7 @@ export function applyMembers(data, collected, salt) {
     const now = fresh.get(String(room.compeId));
     fresh.delete(String(room.compeId));
     if (!now) return room;
-    const known = new Set(room.players.map((p) => p.id ?? p.name));
-    const joined = now.fetched ? now.players.filter((p) => !known.has(p.id ?? p.name)) : [];
+    const joined = now.fetched ? now.players.filter((p) => !room.players.some((q) => samePlayer(p, q))) : [];
     if (now.members === room.members && now.host === room.host && joined.length === 0) return room;
     if (now.members !== room.members) diffs.push(`#${room.no} ${room.members} → ${now.members}`);
     if (joined.length) diffs.push(`#${room.no} 명단 추가 ${joined.length}명`);

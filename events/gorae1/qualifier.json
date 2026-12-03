@@ -443,66 +443,6 @@
       },
       {
        "id": null,
-       "name": "라고스",
-       "total": 2955740,
-       "roomRank": 1,
-       "songs": [
-        {
-         "name": "Silent Jealousy",
-         "score": 995200
-        },
-        {
-         "name": "練習曲Op.10-4",
-         "score": 993110
-        },
-        {
-         "name": "詩謳兎揺蕩兎",
-         "score": 967430
-        }
-       ]
-      },
-      {
-       "id": null,
-       "name": "초잼",
-       "total": 2932790,
-       "roomRank": 2,
-       "songs": [
-        {
-         "name": "Silent Jealousy",
-         "score": 988640
-        },
-        {
-         "name": "練習曲Op.10-4",
-         "score": 980420
-        },
-        {
-         "name": "詩謳兎揺蕩兎",
-         "score": 963730
-        }
-       ]
-      },
-      {
-       "id": null,
-       "name": "카넬론",
-       "total": null,
-       "roomRank": 3,
-       "songs": [
-        {
-         "name": "Silent Jealousy",
-         "score": null
-        },
-        {
-         "name": "練習曲Op.10-4",
-         "score": null
-        },
-        {
-         "name": "詩謳兎揺蕩兎",
-         "score": null
-        }
-       ]
-      },
-      {
-       "id": null,
        "name": "뱀매",
        "total": null,
        "roomRank": null,
