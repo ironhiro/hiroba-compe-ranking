@@ -8,10 +8,10 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1796262693594,
+ "updatedAt": 1796276532731,
  "snapshots": [
   {
-   "collectedAt": 1796262693594,
+   "collectedAt": 1796276532702,
    "rooms": [
     {
      "compeId": "55293",
@@ -22,9 +22,8 @@
      "asOf": "12/03",
      "players": [
       {
-       "id": null,
+       "id": "09c4e27a9ff00ef3",
        "name": "마히로",
-       "total": 3030490,
        "roomRank": 1,
        "songs": [
         {
@@ -39,12 +38,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 1012700
         }
-       ]
+       ],
+       "total": 3030490
       },
       {
-       "id": null,
+       "id": "90a8054cb4d1c7c9",
        "name": "아카시",
-       "total": 3025300,
        "roomRank": 2,
        "songs": [
         {
@@ -59,12 +58,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 1010610
         }
-       ]
+       ],
+       "total": 3025300
       },
       {
-       "id": null,
+       "id": "e3b4170107fed6d2",
        "name": "경고한",
-       "total": 3023840,
        "roomRank": 3,
        "songs": [
         {
@@ -79,12 +78,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 1008080
         }
-       ]
+       ],
+       "total": 3023840
       },
       {
-       "id": null,
+       "id": "755c3af9235e645d",
        "name": "타이코랩스",
-       "total": 3016600,
        "roomRank": 4,
        "songs": [
         {
@@ -99,12 +98,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 1004390
         }
-       ]
+       ],
+       "total": 3016600
       },
       {
-       "id": null,
+       "id": "b3ab2a642c7f79d2",
        "name": "이토구",
-       "total": 3011730,
        "roomRank": 5,
        "songs": [
         {
@@ -119,12 +118,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 999150
         }
-       ]
+       ],
+       "total": 3011730
       },
       {
-       "id": null,
+       "id": "519f16c7cf0bdbfe",
        "name": "뉴",
-       "total": 3002520,
        "roomRank": 6,
        "songs": [
         {
@@ -139,12 +138,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 997080
         }
-       ]
+       ],
+       "total": 3002520
       },
       {
-       "id": null,
+       "id": "dab868246a46246b",
        "name": "붕오떡",
-       "total": 2994330,
        "roomRank": 7,
        "songs": [
         {
@@ -159,12 +158,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 997410
         }
-       ]
+       ],
+       "total": 2994330
       },
       {
-       "id": null,
+       "id": "993dd4bfaac75335",
        "name": "관악산현인",
-       "total": 2993340,
        "roomRank": 8,
        "songs": [
         {
@@ -179,12 +178,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 988350
         }
-       ]
+       ],
+       "total": 2993340
       },
       {
-       "id": null,
+       "id": "6667091ccecac162",
        "name": "폴라게스트",
-       "total": 2982030,
        "roomRank": 9,
        "songs": [
         {
@@ -199,12 +198,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 992550
         }
-       ]
+       ],
+       "total": 2982030
       },
       {
-       "id": null,
+       "id": "1c7e9fcc6833a1f3",
        "name": "주계열성",
-       "total": 2972010,
        "roomRank": 10,
        "songs": [
         {
@@ -219,12 +218,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 987300
         }
-       ]
+       ],
+       "total": 2972010
       },
       {
-       "id": null,
+       "id": "65f185b4aa371f15",
        "name": "팅민",
-       "total": 2950370,
        "roomRank": 11,
        "songs": [
         {
@@ -239,12 +238,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 969560
         }
-       ]
+       ],
+       "total": 2950370
       },
       {
-       "id": null,
+       "id": "73d2f6bbf098744c",
        "name": "우메",
-       "total": 2944310,
        "roomRank": 12,
        "songs": [
         {
@@ -259,12 +258,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 975690
         }
-       ]
+       ],
+       "total": 2944310
       },
       {
-       "id": null,
+       "id": "2693f4ca4ff5f99d",
        "name": "야마카와",
-       "total": null,
        "roomRank": 13,
        "songs": [
         {
@@ -279,12 +278,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       },
       {
-       "id": null,
+       "id": "2dfe289eda36a352",
        "name": "시안",
-       "total": null,
        "roomRank": 13,
        "songs": [
         {
@@ -299,12 +298,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       },
       {
-       "id": null,
+       "id": "0ba98f3b1db9da05",
        "name": "스마일리",
-       "total": null,
        "roomRank": 13,
        "songs": [
         {
@@ -319,7 +318,8 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       }
      ]
     },
@@ -327,14 +327,13 @@
      "compeId": "55300",
      "no": 2,
      "name": "제1회 고래치컵 예선 #2",
-     "host": "검",
+     "host": "수리겁",
      "members": "15人（現在2人）",
      "asOf": "12/03",
      "players": [
       {
-       "id": null,
+       "id": "f5bf843c1bca9eae",
        "name": "탄동",
-       "total": 2883810,
        "roomRank": 1,
        "songs": [
         {
@@ -349,12 +348,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 962420
         }
-       ]
+       ],
+       "total": 2883810
       },
       {
-       "id": null,
-       "name": "검",
-       "total": 2733260,
+       "id": "47c693defa66422a",
+       "name": "수리겁",
        "roomRank": 2,
        "songs": [
         {
@@ -369,7 +368,8 @@
          "name": "詩謳兎揺蕩兎",
          "score": 863960
         }
-       ]
+       ],
+       "total": 2733260
       }
      ]
     },
@@ -382,9 +382,8 @@
      "asOf": "12/03",
      "players": [
       {
-       "id": null,
+       "id": "81b001834800519c",
        "name": "라고스",
-       "total": 2955740,
        "roomRank": 1,
        "songs": [
         {
@@ -399,12 +398,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 967430
         }
-       ]
+       ],
+       "total": 2955740
       },
       {
-       "id": null,
+       "id": "c943e7726e3f3afd",
        "name": "초잼",
-       "total": 2932790,
        "roomRank": 2,
        "songs": [
         {
@@ -419,12 +418,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 963730
         }
-       ]
+       ],
+       "total": 2932790
       },
       {
-       "id": null,
+       "id": "eb77997cbf828a67",
        "name": "카넬론",
-       "total": null,
        "roomRank": 3,
        "songs": [
         {
@@ -439,7 +438,8 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       }
      ]
     },
@@ -452,9 +452,8 @@
      "asOf": "12/03",
      "players": [
       {
-       "id": null,
+       "id": "f1c6f5fdf8756d91",
        "name": "맥스봉",
-       "total": 2919580,
        "roomRank": 1,
        "songs": [
         {
@@ -469,12 +468,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 940000
         }
-       ]
+       ],
+       "total": 2919580
       },
       {
-       "id": null,
+       "id": "776f8213df124fa0",
        "name": "넬론",
-       "total": null,
        "roomRank": 2,
        "songs": [
         {
@@ -489,12 +488,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       },
       {
-       "id": null,
+       "id": "328f6aff6ec49a06",
        "name": "ざこどんだ",
-       "total": null,
        "roomRank": 2,
        "songs": [
         {
@@ -509,7 +508,8 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       }
      ]
     },
@@ -522,9 +522,8 @@
      "asOf": "12/03",
      "players": [
       {
-       "id": null,
+       "id": "cecaf6ed498344ea",
        "name": "김태협",
-       "total": 3010610,
        "roomRank": 1,
        "songs": [
         {
@@ -539,12 +538,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 1000810
         }
-       ]
+       ],
+       "total": 3010610
       },
       {
-       "id": null,
+       "id": "1092010ce91a8b79",
        "name": "흙",
-       "total": null,
        "roomRank": 2,
        "songs": [
         {
@@ -559,7 +558,8 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       }
      ]
     },
@@ -572,9 +572,8 @@
      "asOf": "12/03",
      "players": [
       {
-       "id": null,
+       "id": "8626008649ffe134",
        "name": "초딩동더",
-       "total": 2962740,
        "roomRank": 1,
        "songs": [
         {
@@ -589,12 +588,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 985500
         }
-       ]
+       ],
+       "total": 2962740
       },
       {
-       "id": null,
+       "id": "69301671a13d6c1f",
        "name": "릿키",
-       "total": 2961340,
        "roomRank": 2,
        "songs": [
         {
@@ -609,12 +608,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 966200
         }
-       ]
+       ],
+       "total": 2961340
       },
       {
-       "id": null,
+       "id": "891d77d625f36cdc",
        "name": "미노",
-       "total": null,
        "roomRank": 3,
        "songs": [
         {
@@ -629,7 +628,8 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       }
      ]
     },
@@ -642,9 +642,8 @@
      "asOf": "12/03",
      "players": [
       {
-       "id": null,
+       "id": "c76527b17b329e43",
        "name": "히다",
-       "total": 2998710,
        "roomRank": 1,
        "songs": [
         {
@@ -659,12 +658,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 990290
         }
-       ]
+       ],
+       "total": 2998710
       },
       {
-       "id": null,
+       "id": "f24d7524849a9a07",
        "name": "창태좀",
-       "total": null,
        "roomRank": 2,
        "songs": [
         {
@@ -679,12 +678,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       },
       {
-       "id": null,
+       "id": "bc1bb8b5d9293b63",
        "name": "죠리퐁",
-       "total": null,
        "roomRank": 2,
        "songs": [
         {
@@ -699,7 +698,8 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       }
      ]
     },
@@ -712,9 +712,8 @@
      "asOf": "12/03",
      "players": [
       {
-       "id": null,
+       "id": "3bfbf408ccdaa1f5",
        "name": "사쿠마",
-       "total": 3021950,
        "roomRank": 1,
        "songs": [
         {
@@ -729,12 +728,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 1007140
         }
-       ]
+       ],
+       "total": 3021950
       },
       {
-       "id": null,
+       "id": "4cbfafb5a33de877",
        "name": "るくてぃ",
-       "total": 3017820,
        "roomRank": 2,
        "songs": [
         {
@@ -749,12 +748,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 1003770
         }
-       ]
+       ],
+       "total": 3017820
       },
       {
-       "id": null,
+       "id": "17a700fd8d12e23f",
        "name": "쿠팡맨",
-       "total": 3016600,
        "roomRank": 3,
        "songs": [
         {
@@ -769,12 +768,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 1005560
         }
-       ]
+       ],
+       "total": 3016600
       },
       {
-       "id": null,
+       "id": "51196444029cfa1f",
        "name": "쵸단",
-       "total": 3000570,
        "roomRank": 4,
        "songs": [
         {
@@ -789,12 +788,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 995430
         }
-       ]
+       ],
+       "total": 3000570
       },
       {
-       "id": null,
+       "id": "8c68c0f8ef5ad6c1",
        "name": "깨꿀",
-       "total": 2998750,
        "roomRank": 5,
        "songs": [
         {
@@ -809,12 +808,12 @@
          "name": "詩謳兎揺蕩兎",
          "score": 991650
         }
-       ]
+       ],
+       "total": 2998750
       },
       {
-       "id": null,
+       "id": "7b9c9f256be900ce",
        "name": "승수",
-       "total": 2912260,
        "roomRank": 6,
        "songs": [
         {
@@ -829,7 +828,8 @@
          "name": "詩謳兎揺蕩兎",
          "score": 935640
         }
-       ]
+       ],
+       "total": 2912260
       }
      ]
     },
@@ -842,9 +842,8 @@
      "asOf": "12/03",
      "players": [
       {
-       "id": null,
+       "id": "7c070f8bf10c7c21",
        "name": "똥",
-       "total": null,
        "roomRank": 1,
        "songs": [
         {
@@ -859,7 +858,8 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       }
      ]
     },
@@ -872,9 +872,8 @@
      "asOf": "12/03",
      "players": [
       {
-       "id": null,
+       "id": "00efe4c6b1607289",
        "name": "온새미로",
-       "total": null,
        "roomRank": 1,
        "songs": [
         {
@@ -889,24 +888,25 @@
          "name": "詩謳兎揺蕩兎",
          "score": null
         }
-       ]
+       ],
+       "total": null
       }
      ]
     }
    ],
-   "errors": [],
-   "membersAt": 1796262693594
+   "errors": []
   },
   {
    "collectedAt": 1796200003419,
+   "errors": [],
    "rooms": [
     {
+     "asOf": "12/02",
      "compeId": "55293",
-     "no": 1,
-     "name": "제1회 고래치컵 예선 #1",
      "host": "붕오떡",
      "members": "15人（現在15人）",
-     "asOf": "12/02",
+     "name": "제1회 고래치컵 예선 #1",
+     "no": 1,
      "players": [
       {
        "id": "09c4e27a9ff00ef3",
@@ -1211,12 +1211,12 @@
      ]
     },
     {
+     "asOf": "12/02",
      "compeId": "55300",
-     "no": 2,
-     "name": "제1회 고래치컵 예선 #2",
      "host": "수리겁",
      "members": "15人（現在2人）",
-     "asOf": "12/02",
+     "name": "제1회 고래치컵 예선 #2",
+     "no": 2,
      "players": [
       {
        "id": "47c693defa66422a",
@@ -1261,12 +1261,12 @@
      ]
     },
     {
+     "asOf": "12/02",
      "compeId": "55299",
-     "no": 3,
-     "name": "제1회 고래치컵 예선 #3",
      "host": "카넬론",
      "members": "15人（現在3人）",
-     "asOf": "12/02",
+     "name": "제1회 고래치컵 예선 #3",
+     "no": 3,
      "players": [
       {
        "id": "81b001834800519c",
@@ -1331,12 +1331,12 @@
      ]
     },
     {
+     "asOf": "12/02",
      "compeId": "55301",
-     "no": 4,
-     "name": "제1회 고래치컵 예선 #4",
      "host": "넬론",
      "members": "15人（現在3人）",
-     "asOf": "12/02",
+     "name": "제1회 고래치컵 예선 #4",
+     "no": 4,
      "players": [
       {
        "id": "f1c6f5fdf8756d91",
@@ -1401,12 +1401,12 @@
      ]
     },
     {
+     "asOf": "12/02",
      "compeId": "55296",
-     "no": 5,
-     "name": "제1회 고래치컵 예선 #5",
      "host": "흙",
      "members": "15人（現在2人）",
-     "asOf": "12/02",
+     "name": "제1회 고래치컵 예선 #5",
+     "no": 5,
      "players": [
       {
        "id": "1092010ce91a8b79",
@@ -1451,12 +1451,12 @@
      ]
     },
     {
+     "asOf": "12/02",
      "compeId": "55297",
-     "no": 6,
-     "name": "제1회 고래치컵 예선 #6",
      "host": "미노",
      "members": "15人（現在3人）",
-     "asOf": "12/02",
+     "name": "제1회 고래치컵 예선 #6",
+     "no": 6,
      "players": [
       {
        "id": "8626008649ffe134",
@@ -1521,12 +1521,12 @@
      ]
     },
     {
+     "asOf": "12/02",
      "compeId": "55298",
-     "no": 7,
-     "name": "제1회 고래치컵 예선 #7",
      "host": "창태좀",
      "members": "15人（現在3人）",
-     "asOf": "12/02",
+     "name": "제1회 고래치컵 예선 #7",
+     "no": 7,
      "players": [
       {
        "id": "c76527b17b329e43",
@@ -1591,12 +1591,12 @@
      ]
     },
     {
+     "asOf": "12/02",
      "compeId": "55294",
-     "no": 8,
-     "name": "제1회 고래치컵 예선 #8",
      "host": "るくてぃ",
      "members": "15人（現在6人）",
-     "asOf": "12/02",
+     "name": "제1회 고래치컵 예선 #8",
+     "no": 8,
      "players": [
       {
        "id": "3bfbf408ccdaa1f5",
@@ -1721,12 +1721,12 @@
      ]
     },
     {
+     "asOf": "12/02",
      "compeId": "55295",
-     "no": 9,
-     "name": "제1회 고래치컵 예선 #9",
      "host": "똥",
      "members": "15人（現在1人）",
-     "asOf": "12/02",
+     "name": "제1회 고래치컵 예선 #9",
+     "no": 9,
      "players": [
       {
        "id": "7c070f8bf10c7c21",
@@ -1751,12 +1751,12 @@
      ]
     },
     {
+     "asOf": "12/02",
      "compeId": "55302",
-     "no": 10,
-     "name": "제1회 고래치컵 예선 #10",
      "host": "온새미로",
      "members": "15人（現在1人）",
-     "asOf": "12/02",
+     "name": "제1회 고래치컵 예선 #10",
+     "no": 10,
      "players": [
       {
        "id": "00efe4c6b1607289",
@@ -1780,8 +1780,7 @@
       }
      ]
     }
-   ],
-   "errors": []
+   ]
   }
  ]
 }
