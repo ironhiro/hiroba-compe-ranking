@@ -8,7 +8,7 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1796285147834,
+ "updatedAt": 1796292350857,
  "snapshots": [
   {
    "collectedAt": 1796276532702,
@@ -728,7 +728,7 @@
      "no": 8,
      "name": "제1회 고래치컵 예선 #8",
      "host": "るくてぃ",
-     "members": "15人（現在6人）",
+     "members": "15人（現在7人）",
      "asOf": "12/03",
      "players": [
       {
@@ -850,6 +850,26 @@
         }
        ],
        "total": 2912260
+      },
+      {
+       "id": null,
+       "name": "대구예이루",
+       "total": null,
+       "roomRank": null,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ]
       }
      ]
     },
@@ -915,7 +935,7 @@
     }
    ],
    "errors": [],
-   "membersAt": 1796285147834
+   "membersAt": 1796292350857
   },
   {
    "collectedAt": 1796200003419,
