@@ -8,10 +8,10 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1796257635924,
+ "updatedAt": 1796262693594,
  "snapshots": [
   {
-   "collectedAt": 1796257635924,
+   "collectedAt": 1796262693594,
    "rooms": [
     {
      "compeId": "55293",
@@ -327,7 +327,7 @@
      "compeId": "55300",
      "no": 2,
      "name": "제1회 고래치컵 예선 #2",
-     "host": "수리겁",
+     "host": "검",
      "members": "15人（現在2人）",
      "asOf": "12/03",
      "players": [
@@ -353,7 +353,7 @@
       },
       {
        "id": null,
-       "name": "수리겁",
+       "name": "검",
        "total": 2733260,
        "roomRank": 2,
        "songs": [
@@ -895,7 +895,7 @@
     }
    ],
    "errors": [],
-   "membersAt": 1796257635924
+   "membersAt": 1796262693594
   },
   {
    "collectedAt": 1796200003419,
