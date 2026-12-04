@@ -8,7 +8,7 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1796349093899,
+ "updatedAt": 1796357151394,
  "snapshots": [
   {
    "collectedAt": 1796349093899,
@@ -588,7 +588,7 @@
      "no": 6,
      "name": "제1회 고래치컵 예선 #6",
      "host": "미노",
-     "members": "15人（現在3人）",
+     "members": "15人（現在4人）",
      "asOf": "12/04",
      "players": [
       {
@@ -636,6 +636,26 @@
        "name": "미노",
        "total": null,
        "roomRank": 3,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ]
+      },
+      {
+       "id": null,
+       "name": "콩",
+       "total": null,
+       "roomRank": null,
        "songs": [
         {
          "name": "Silent Jealousy",
@@ -935,7 +955,7 @@
     }
    ],
    "errors": [],
-   "membersAt": 1796349093899
+   "membersAt": 1796357151393
   },
   {
    "collectedAt": 1796276532702,
