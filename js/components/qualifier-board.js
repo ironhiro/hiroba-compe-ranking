@@ -7,6 +7,7 @@ const DAY_MS = 86_400_000;
 const GAME_DAY_OFFSET_MS = 5 * 3_600_000; // 히로바의 하루는 05:00에 바뀐다
 const DEFAULT_REFRESH = [10, 30];
 const DEFAULT_RESERVES = 2; // 통과 인원 다음 순위를 예비 후보로 표시
+export const PAGE_SIZE = 20; // 순위표 한 페이지에 보이는 인원
 
 const parseLocalDate = (isoDate) => {
   const [y, m, d] = (isoDate ?? '').split('-').map(Number);
@@ -141,6 +142,7 @@ const renderSongs = (player) => (player.songs ?? [])
 function renderRankedRow(player, standings) {
   const classes = [
     'row',
+    player.rank <= 3 ? 'top' : '',
     player.qualified ? 'in' : '',
     player.reserve ? 'reserve' : '',
     player.lastQualified ? 'cutline' : '',
@@ -158,6 +160,24 @@ function renderRankedRow(player, standings) {
     </summary>
     <ul class="songs">${renderSongs(player)}</ul>
   </details>`;
+}
+
+/** 순위표 아래 페이지 이동 버튼. 한 페이지로 끝나면 그리지 않는다. */
+function renderPager(page, pageCount, total) {
+  if (pageCount <= 1) return '';
+  const button = (target, label, extra = '') => `<button type="button" data-page="${target}"${extra}>${label}</button>`;
+  const numbers = Array.from({ length: pageCount }, (_, i) => {
+    const n = i + 1;
+    const from = i * PAGE_SIZE + 1;
+    const to = Math.min(n * PAGE_SIZE, total);
+    return button(n, `${from}~${to}`, n === page ? ' aria-current="page"' : '');
+  }).join('');
+  return `
+  <nav class="pager" aria-label="순위표 페이지">
+    ${button(page - 1, '‹ 이전', page <= 1 ? ' disabled' : '')}
+    ${numbers}
+    ${button(page + 1, '다음 ›', page >= pageCount ? ' disabled' : '')}
+  </nav>`;
 }
 
 const renderUnrankedRow = (player) => `
@@ -182,7 +202,7 @@ function renderRoom(room) {
 }
 
 /** 순위표 본문 HTML */
-export function renderBoard(data) {
+export function renderBoard(data, page = 1) {
   const { config, snapshots } = data ?? {};
   const [snapshot, previousSnapshot = null] = Array.isArray(snapshots) ? snapshots : [];
   if (!config || !snapshot) {
@@ -202,7 +222,12 @@ export function renderBoard(data) {
     ...standings.duplicates.map((d) => `중복 참가(높은 점수만 집계): ${d}`),
   ].map((n) => `<li>${escapeHtml(n)}</li>`).join('');
 
-  const rankedRows = standings.ranked.map((p) => renderRankedRow(p, standings)).join('');
+  const pageCount = Math.max(1, Math.ceil(standings.ranked.length / PAGE_SIZE));
+  const currentPage = Math.min(Math.max(1, page), pageCount);
+  const rankedRows = standings.ranked
+    .slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE)
+    .map((p) => renderRankedRow(p, standings))
+    .join('');
   const unranked = standings.unranked.length ? `
   <section class="unranked">
     <h2>순위 미정 <small>${standings.unranked.length}명</small></h2>
@@ -221,6 +246,7 @@ export function renderBoard(data) {
     <div class="head"><span>순위</span><span>변동</span><span>플레이어</span><span>방</span><span>총점</span><span>상태</span></div>
     ${rankedRows || '<p class="empty">아직 점수를 등록한 참가자가 없습니다.</p>'}
   </div>
+  ${renderPager(currentPage, pageCount, standings.ranked.length)}
   ${unranked}
   <details class="rooms"><summary>방 목록 (${snapshot.rooms.length})${snapshot.membersAt && snapshot.membersAt !== snapshot.collectedAt ? ` <small>인원 갱신 ${escapeHtml(formatDateTime(snapshot.membersAt))}</small>` : ''} <small>왼쪽의 유저를 클릭하면 대회 정보를 확인할 수 있습니다</small></summary><ul>${rooms}</ul></details>
   ${notes ? `<details class="notes"><summary>참고 (${standings.duplicates.length + (snapshot.errors?.length ?? 0)})</summary><ul>${notes}</ul></details>` : ''}`;
@@ -228,9 +254,24 @@ export function renderBoard(data) {
 
 export class QualifierBoard extends HTMLElement {
   #data = null;
+  #page = 1;
+
+  constructor() {
+    super();
+    this.addEventListener('click', (event) => {
+      const button = event.target.closest('.pager button[data-page]');
+      if (!button || button.disabled) return;
+      this.#page = Number(button.dataset.page);
+      this.render();
+      // 아래쪽 버튼을 눌렀을 때 순위표 첫 줄이 화면 위로 지나가 있으면 다시 보이게 한다.
+      const board = this.querySelector('.board');
+      if (board && board.getBoundingClientRect().top < 0) board.scrollIntoView({ block: 'start' });
+    });
+  }
 
   set data(value) {
     this.#data = value;
+    this.#page = 1;
     this.render();
   }
 
@@ -255,7 +296,7 @@ export class QualifierBoard extends HTMLElement {
   }
 
   render() {
-    this.innerHTML = renderBoard(this.#data);
+    this.innerHTML = renderBoard(this.#data, this.#page);
   }
 }
 

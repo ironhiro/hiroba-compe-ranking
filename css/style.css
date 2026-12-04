@@ -138,7 +138,7 @@ main {
   font-size: 17px;
   text-align: center;
 }
-.row:nth-of-type(-n+3) .rank { color: var(--brand-ink); }
+.row.top .rank { color: var(--brand-ink); }
 .name { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .room { color: var(--muted); font-size: 13px; }
 .total { font-variant-numeric: tabular-nums; font-weight: 700; }
@@ -221,6 +221,28 @@ main {
   text-align: center;
 }
 .board .empty { border: 0; margin: 0; }
+
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 12px;
+}
+.pager button {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 3px solid var(--brand-ink);
+  background: var(--white);
+  color: var(--ink-strong);
+  font-size: 13px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+.pager button:hover:not(:disabled) { background: var(--brand-soft); }
+.pager button[aria-current="page"] { background: var(--brand-ink); color: var(--on-ink); }
+.pager button:disabled { opacity: .4; cursor: default; }
 
 footer {
   max-width: 880px;
