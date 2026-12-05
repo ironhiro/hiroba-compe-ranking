@@ -3,7 +3,7 @@
  "config": {
   "name": "제1회 고래치컵 예선",
   "startDate": "2026-11-26",
-  "days": 10,
+  "days": 11,
   "cutoff": 16,
   "reserves": 2,
   "refreshTime": "10:30"
