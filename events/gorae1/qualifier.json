@@ -8,7 +8,7 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1796434204820,
+ "updatedAt": 1796447148852,
  "snapshots": [
   {
    "collectedAt": 1796434204780,
@@ -938,7 +938,7 @@
      "no": 9,
      "name": "제1회 고래치컵 예선 #9",
      "host": "똥",
-     "members": "15人（現在1人）",
+     "members": "15人（現在2人）",
      "asOf": "12/05",
      "players": [
       {
@@ -960,6 +960,26 @@
         }
        ],
        "total": null
+      },
+      {
+       "id": null,
+       "name": "어볶",
+       "total": null,
+       "roomRank": null,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ]
       }
      ]
     },
@@ -994,7 +1014,8 @@
      ]
     }
    ],
-   "errors": []
+   "errors": [],
+   "membersAt": 1796447148851
   },
   {
    "collectedAt": 1796375339016,
