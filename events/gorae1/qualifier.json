@@ -8,7 +8,7 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1796447148852,
+ "updatedAt": 1796457961642,
  "snapshots": [
   {
    "collectedAt": 1796434204780,
@@ -988,7 +988,7 @@
      "no": 10,
      "name": "제1회 고래치컵 예선 #10",
      "host": "온새미로",
-     "members": "15人（現在1人）",
+     "members": "15人（現在2人）",
      "asOf": "12/05",
      "players": [
       {
@@ -1010,12 +1010,32 @@
         }
        ],
        "total": null
+      },
+      {
+       "id": null,
+       "name": "아지타토",
+       "total": null,
+       "roomRank": null,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ]
       }
      ]
     }
    ],
    "errors": [],
-   "membersAt": 1796447148851
+   "membersAt": 1796457961642
   },
   {
    "collectedAt": 1796375339016,
