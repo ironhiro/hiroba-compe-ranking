@@ -1,5 +1,5 @@
 const JOBS = {
-  '50 1 * * *': { workflow: 'collect-ranking.yml', inputs: { skip_if_done: 'true' } },
+  '20 23 * * *': { workflow: 'collect-ranking.yml', inputs: { skip_if_done: 'true' } },
   '5 * * * *': { workflow: 'collect-members.yml', inputs: {} },
 };
 
