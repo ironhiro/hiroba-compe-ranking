@@ -8,7 +8,7 @@
   "reserves": 2,
   "refreshTime": "10:30"
  },
- "updatedAt": 1796547951430,
+ "updatedAt": 1796555148334,
  "snapshots": [
   {
    "collectedAt": 1796521890710,
@@ -378,7 +378,7 @@
      "no": 3,
      "name": "제1회 고래치컵 예선 #3",
      "host": "카넬론",
-     "members": "15人（現在5人）",
+     "members": "15人（現在6人）",
      "asOf": "12/06",
      "players": [
       {
@@ -466,6 +466,26 @@
        "name": "우시오노아",
        "total": null,
        "roomRank": 5,
+       "songs": [
+        {
+         "name": "Silent Jealousy",
+         "score": null
+        },
+        {
+         "name": "練習曲Op.10-4",
+         "score": null
+        },
+        {
+         "name": "詩謳兎揺蕩兎",
+         "score": null
+        }
+       ]
+      },
+      {
+       "id": null,
+       "name": "빙수",
+       "total": null,
+       "roomRank": null,
        "songs": [
         {
          "name": "Silent Jealousy",
@@ -1055,7 +1075,7 @@
     }
    ],
    "errors": [],
-   "membersAt": 1796547951430
+   "membersAt": 1796555148334
   },
   {
    "collectedAt": 1796434204780,
